@@ -1,173 +1,173 @@
 {
-  "collectedAt": "2026-11-23T16:44:27.644Z",
+  "collectedAt": "2026-11-30T17:41:03.850Z",
   "npm_downloads": [
     {
       "package": "ajv",
-      "totalDownloads": 546687013,
+      "totalDownloads": 503436330,
       "dailyDownloads": [
         {
-          "downloads": 90677994,
-          "day": "2026-11-16"
+          "downloads": 88024071,
+          "day": "2026-11-23"
         },
         {
-          "downloads": 95139565,
-          "day": "2026-11-17"
+          "downloads": 93099508,
+          "day": "2026-11-24"
         },
         {
-          "downloads": 94953925,
-          "day": "2026-11-18"
+          "downloads": 88094400,
+          "day": "2026-11-25"
         },
         {
-          "downloads": 92943445,
-          "day": "2026-11-19"
+          "downloads": 78289829,
+          "day": "2026-11-26"
         },
         {
-          "downloads": 82477217,
-          "day": "2026-11-20"
+          "downloads": 69788679,
+          "day": "2026-11-27"
         },
         {
-          "downloads": 46141746,
-          "day": "2026-11-21"
+          "downloads": 42790421,
+          "day": "2026-11-28"
         },
         {
-          "downloads": 44353121,
-          "day": "2026-11-22"
+          "downloads": 43349422,
+          "day": "2026-11-29"
         }
       ]
     },
     {
       "package": "jsonschema",
-      "totalDownloads": 8658851,
+      "totalDownloads": 7499218,
       "dailyDownloads": [
         {
-          "downloads": 1466784,
-          "day": "2026-11-16"
+          "downloads": 1454345,
+          "day": "2026-11-23"
         },
         {
-          "downloads": 1618806,
-          "day": "2026-11-17"
+          "downloads": 1542379,
+          "day": "2026-11-24"
         },
         {
-          "downloads": 1607378,
-          "day": "2026-11-18"
+          "downloads": 1426811,
+          "day": "2026-11-25"
         },
         {
-          "downloads": 1545750,
-          "day": "2026-11-19"
+          "downloads": 1169944,
+          "day": "2026-11-26"
         },
         {
-          "downloads": 1360952,
-          "day": "2026-11-20"
+          "downloads": 992847,
+          "day": "2026-11-27"
         },
         {
-          "downloads": 561451,
-          "day": "2026-11-21"
+          "downloads": 463573,
+          "day": "2026-11-28"
         },
         {
-          "downloads": 497730,
-          "day": "2026-11-22"
+          "downloads": 449319,
+          "day": "2026-11-29"
         }
       ]
     },
     {
       "package": "z-schema",
-      "totalDownloads": 3733212,
+      "totalDownloads": 3389707,
       "dailyDownloads": [
         {
-          "downloads": 634486,
-          "day": "2026-11-16"
+          "downloads": 630852,
+          "day": "2026-11-23"
         },
         {
-          "downloads": 695793,
-          "day": "2026-11-17"
+          "downloads": 665142,
+          "day": "2026-11-24"
         },
         {
-          "downloads": 698563,
-          "day": "2026-11-18"
+          "downloads": 639562,
+          "day": "2026-11-25"
         },
         {
-          "downloads": 692160,
-          "day": "2026-11-19"
+          "downloads": 543043,
+          "day": "2026-11-26"
         },
         {
-          "downloads": 544997,
-          "day": "2026-11-20"
+          "downloads": 465590,
+          "day": "2026-11-27"
         },
         {
-          "downloads": 231527,
-          "day": "2026-11-21"
+          "downloads": 211801,
+          "day": "2026-11-28"
         },
         {
-          "downloads": 235686,
-          "day": "2026-11-22"
+          "downloads": 233717,
+          "day": "2026-11-29"
         }
       ]
     },
     {
       "package": "tv4",
-      "totalDownloads": 3452964,
+      "totalDownloads": 3134539,
       "dailyDownloads": [
         {
-          "downloads": 600351,
-          "day": "2026-11-16"
+          "downloads": 564425,
+          "day": "2026-11-23"
         },
         {
-          "downloads": 620446,
-          "day": "2026-11-17"
+          "downloads": 589503,
+          "day": "2026-11-24"
         },
         {
-          "downloads": 628560,
-          "day": "2026-11-18"
+          "downloads": 577551,
+          "day": "2026-11-25"
         },
         {
-          "downloads": 608615,
-          "day": "2026-11-19"
+          "downloads": 506500,
+          "day": "2026-11-26"
         },
         {
-          "downloads": 535626,
-          "day": "2026-11-20"
+          "downloads": 444325,
+          "day": "2026-11-27"
         },
         {
-          "downloads": 231652,
-          "day": "2026-11-21"
+          "downloads": 226759,
+          "day": "2026-11-28"
         },
         {
-          "downloads": 227714,
-          "day": "2026-11-22"
+          "downloads": 225476,
+          "day": "2026-11-29"
         }
       ]
     },
     {
       "package": "ajv-formats",
-      "totalDownloads": 216930726,
+      "totalDownloads": 198954329,
       "dailyDownloads": [
         {
-          "downloads": 35611528,
-          "day": "2026-11-16"
+          "downloads": 34474205,
+          "day": "2026-11-23"
         },
         {
-          "downloads": 37895949,
-          "day": "2026-11-17"
+          "downloads": 37227098,
+          "day": "2026-11-24"
         },
         {
-          "downloads": 38079886,
-          "day": "2026-11-18"
+          "downloads": 35284614,
+          "day": "2026-11-25"
         },
         {
-          "downloads": 37036169,
-          "day": "2026-11-19"
+          "downloads": 30946416,
+          "day": "2026-11-26"
         },
         {
-          "downloads": 32842190,
-          "day": "2026-11-20"
+          "downloads": 27520617,
+          "day": "2026-11-27"
         },
         {
-          "downloads": 18029150,
-          "day": "2026-11-21"
+          "downloads": 16636556,
+          "day": "2026-11-28"
         },
         {
-          "downloads": 17435854,
-          "day": "2026-11-22"
+          "downloads": 16864823,
+          "day": "2026-11-29"
         }
       ]
     }
