@@ -3599,6 +3599,82 @@
   [
     {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "required": [
+        "foo"
+      ],
+      "dependentRequired": {
+        "foo": [
+          "bar"
+        ]
+      }
+    },
+    [
+      [
+        {
+          "foo": 1,
+          "bar": 2
+        },
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        {
+          "foo": 1
+        },
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "dependentRequired": {
+        "foo": [
+          "bar"
+        ],
+        "baz": [
+          "qux"
+        ]
+      }
+    },
+    [
+      [
+        {
+          "foo": 1,
+          "bar": 2,
+          "baz": 3,
+          "qux": 4
+        },
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        {
+          "foo": 1,
+          "bar": 2,
+          "baz": 3
+        },
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
       "dependentSchemas": {
         "bar": {
           "properties": {
@@ -4579,6 +4655,42 @@
   [
     {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "https://test.json-schema.org/ref-to-dynamic-anchor-is-static/root",
+      "$ref": "inner#item",
+      "$defs": {
+        "outer": {
+          "$dynamicAnchor": "item",
+          "type": "null"
+        },
+        "inner": {
+          "$id": "inner",
+          "$dynamicAnchor": "item",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "a string",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        null,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://test.json-schema.org/dynamicRef-without-anchor/root",
       "$ref": "list",
       "$defs": {
@@ -4972,6 +5084,40 @@
         },
         {
           "js-ajv": "valid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$ref": "#/$defs/integer",
+      "$dynamicRef": "#atLeastFive",
+      "$defs": {
+        "integer": {
+          "type": "integer"
+        },
+        "atLeastFive": {
+          "$dynamicAnchor": "atLeastFive",
+          "minimum": 5
+        }
+      }
+    },
+    [
+      [
+        6,
+        {
+          "js-ajv": "error",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "error",
           "python-jsonschema": "invalid",
           "js-hyperjump": "invalid"
         }
@@ -5653,6 +5799,34 @@
       ],
       [
         "a\u0308",
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "integer",
+      "enum": [
+        1,
+        2
+      ]
+    },
+    [
+      [
+        1,
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        3,
         {
           "js-ajv": "invalid",
           "python-jsonschema": "invalid",
@@ -8053,6 +8227,223 @@
   [
     {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com/a/b/c.json",
+      "$ref": "../d.json",
+      "$defs": {
+        "target": {
+          "$id": "http://example.com/a/d.json",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com/a/b/c.json",
+      "$ref": "../../d.json",
+      "$defs": {
+        "target": {
+          "$id": "http://example.com/d.json",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com/a/b/c.json",
+      "$ref": "x/..",
+      "$defs": {
+        "target": {
+          "$id": "http://example.com/a/b/",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com/a.json",
+      "$ref": "x/.",
+      "$defs": {
+        "target": {
+          "$id": "http://example.com/x/",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com/a.json?x",
+      "$ref": "?y",
+      "$defs": {
+        "target": {
+          "$id": "http://example.com/a.json?y",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com/a.json",
+      "$ref": "//other.example.com/b.json",
+      "$defs": {
+        "target": {
+          "$id": "http://other.example.com/b.json",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "http://example.com",
+      "$ref": "foo.json",
+      "$defs": {
+        "target": {
+          "$id": "http://example.com/foo.json",
+          "type": "string"
+        }
+      }
+    },
+    [
+      [
+        "foo",
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        1,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
       "if": {
         "const": 0
       }
@@ -9724,6 +10115,31 @@
   [
     {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "maximum": 10,
+      "exclusiveMaximum": 5
+    },
+    [
+      [
+        4,
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        7,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
       "minItems": 1
     },
     [
@@ -10236,6 +10652,30 @@
   [
     {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "multipleOf": 0.25
+    },
+    [
+      [
+        8.75,
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        8.75000000000001,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "valid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
       "type": "integer",
       "multipleOf": 0.123456789
     },
@@ -10262,6 +10702,22 @@
         {
           "js-ajv": "valid",
           "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "multipleOf": 1
+    },
+    [
+      [
+        1e-20,
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
           "js-hyperjump": "valid"
         }
       ]
@@ -17888,6 +18344,33 @@
             "bar": "foo"
           },
           "bar": "bar"
+        },
+        {
+          "js-ajv": "invalid",
+          "python-jsonschema": "invalid",
+          "js-hyperjump": "invalid"
+        }
+      ]
+    ]
+  ],
+  [
+    {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "unevaluatedItems": false,
+      "unevaluatedProperties": false
+    },
+    [
+      [
+        {},
+        {
+          "js-ajv": "valid",
+          "python-jsonschema": "valid",
+          "js-hyperjump": "valid"
+        }
+      ],
+      [
+        {
+          "foo": 1
         },
         {
           "js-ajv": "invalid",
