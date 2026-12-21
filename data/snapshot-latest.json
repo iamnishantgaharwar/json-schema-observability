@@ -1,173 +1,173 @@
 {
-  "collectedAt": "2026-12-14T23:46:52.490Z",
+  "collectedAt": "2026-12-21T13:44:45.300Z",
   "npm_downloads": [
     {
       "package": "ajv",
-      "totalDownloads": 575847009,
+      "totalDownloads": 576356388,
       "dailyDownloads": [
         {
-          "downloads": 94219382,
-          "day": "2026-12-07"
+          "downloads": 96655893,
+          "day": "2026-12-14"
         },
         {
-          "downloads": 96791299,
-          "day": "2026-12-08"
+          "downloads": 100579822,
+          "day": "2026-12-15"
         },
         {
-          "downloads": 98441036,
-          "day": "2026-12-09"
+          "downloads": 99612939,
+          "day": "2026-12-16"
         },
         {
-          "downloads": 98268402,
-          "day": "2026-12-10"
+          "downloads": 96805319,
+          "day": "2026-12-17"
         },
         {
-          "downloads": 88416769,
-          "day": "2026-12-11"
+          "downloads": 86474183,
+          "day": "2026-12-18"
         },
         {
-          "downloads": 50571150,
-          "day": "2026-12-12"
+          "downloads": 48708710,
+          "day": "2026-12-19"
         },
         {
-          "downloads": 49138971,
-          "day": "2026-12-13"
+          "downloads": 47519522,
+          "day": "2026-12-20"
         }
       ]
     },
     {
       "package": "jsonschema",
-      "totalDownloads": 8941978,
+      "totalDownloads": 9060363,
       "dailyDownloads": [
         {
-          "downloads": 1480814,
-          "day": "2026-12-07"
+          "downloads": 1564271,
+          "day": "2026-12-14"
         },
         {
-          "downloads": 1636339,
-          "day": "2026-12-08"
+          "downloads": 1713497,
+          "day": "2026-12-15"
         },
         {
-          "downloads": 1647646,
-          "day": "2026-12-09"
+          "downloads": 1695114,
+          "day": "2026-12-16"
         },
         {
-          "downloads": 1621427,
-          "day": "2026-12-10"
+          "downloads": 1612995,
+          "day": "2026-12-17"
         },
         {
-          "downloads": 1406151,
-          "day": "2026-12-11"
+          "downloads": 1419114,
+          "day": "2026-12-18"
         },
         {
-          "downloads": 605251,
-          "day": "2026-12-12"
+          "downloads": 545247,
+          "day": "2026-12-19"
         },
         {
-          "downloads": 544350,
-          "day": "2026-12-13"
+          "downloads": 510125,
+          "day": "2026-12-20"
         }
       ]
     },
     {
       "package": "z-schema",
-      "totalDownloads": 4035894,
+      "totalDownloads": 4276462,
       "dailyDownloads": [
         {
-          "downloads": 675526,
-          "day": "2026-12-07"
+          "downloads": 716851,
+          "day": "2026-12-14"
         },
         {
-          "downloads": 704629,
-          "day": "2026-12-08"
+          "downloads": 778994,
+          "day": "2026-12-15"
         },
         {
-          "downloads": 732019,
-          "day": "2026-12-09"
+          "downloads": 796822,
+          "day": "2026-12-16"
         },
         {
-          "downloads": 727401,
-          "day": "2026-12-10"
+          "downloads": 769904,
+          "day": "2026-12-17"
         },
         {
-          "downloads": 643985,
-          "day": "2026-12-11"
+          "downloads": 640907,
+          "day": "2026-12-18"
         },
         {
-          "downloads": 272492,
-          "day": "2026-12-12"
+          "downloads": 279259,
+          "day": "2026-12-19"
         },
         {
-          "downloads": 279842,
-          "day": "2026-12-13"
+          "downloads": 293725,
+          "day": "2026-12-20"
         }
       ]
     },
     {
       "package": "tv4",
-      "totalDownloads": 3653131,
+      "totalDownloads": 3824317,
       "dailyDownloads": [
         {
-          "downloads": 610624,
-          "day": "2026-12-07"
+          "downloads": 661170,
+          "day": "2026-12-14"
         },
         {
-          "downloads": 633261,
-          "day": "2026-12-08"
+          "downloads": 701001,
+          "day": "2026-12-15"
         },
         {
-          "downloads": 649497,
-          "day": "2026-12-09"
+          "downloads": 687169,
+          "day": "2026-12-16"
         },
         {
-          "downloads": 667760,
-          "day": "2026-12-10"
+          "downloads": 685771,
+          "day": "2026-12-17"
         },
         {
-          "downloads": 591517,
-          "day": "2026-12-11"
+          "downloads": 592466,
+          "day": "2026-12-18"
         },
         {
-          "downloads": 260551,
-          "day": "2026-12-12"
+          "downloads": 257969,
+          "day": "2026-12-19"
         },
         {
-          "downloads": 239921,
-          "day": "2026-12-13"
+          "downloads": 238771,
+          "day": "2026-12-20"
         }
       ]
     },
     {
       "package": "ajv-formats",
-      "totalDownloads": 232809170,
+      "totalDownloads": 234373225,
       "dailyDownloads": [
         {
-          "downloads": 37860334,
-          "day": "2026-12-07"
+          "downloads": 39049622,
+          "day": "2026-12-14"
         },
         {
-          "downloads": 39373780,
-          "day": "2026-12-08"
+          "downloads": 41306986,
+          "day": "2026-12-15"
         },
         {
-          "downloads": 40061510,
-          "day": "2026-12-09"
+          "downloads": 40825489,
+          "day": "2026-12-16"
         },
         {
-          "downloads": 39896895,
-          "day": "2026-12-10"
+          "downloads": 39606287,
+          "day": "2026-12-17"
         },
         {
-          "downloads": 35911693,
-          "day": "2026-12-11"
+          "downloads": 35101339,
+          "day": "2026-12-18"
         },
         {
-          "downloads": 20268391,
-          "day": "2026-12-12"
+          "downloads": 19467042,
+          "day": "2026-12-19"
         },
         {
-          "downloads": 19436567,
-          "day": "2026-12-13"
+          "downloads": 19016460,
+          "day": "2026-12-20"
         }
       ]
     }
@@ -182,11 +182,11 @@
         "language": "javascript",
         "version": "8.20.0",
         "dialect": "draft2020-12",
-        "passed": 1085,
-        "failed": 27,
+        "passed": 1115,
+        "failed": 37,
         "errored": 238,
-        "total": 1350,
-        "compliance": 80.37
+        "total": 1390,
+        "compliance": 80.22
       },
       {
         "implementation": "python-jsonschema",
@@ -194,11 +194,11 @@
         "language": "python",
         "version": "4.26.0",
         "dialect": "draft2020-12",
-        "passed": 1338,
-        "failed": 3,
+        "passed": 1377,
+        "failed": 4,
         "errored": 9,
-        "total": 1350,
-        "compliance": 99.11
+        "total": 1390,
+        "compliance": 99.06
       },
       {
         "implementation": "js-hyperjump",
@@ -206,11 +206,11 @@
         "language": "javascript",
         "version": "1.18.0",
         "dialect": "draft2020-12",
-        "passed": 1343,
+        "passed": 1383,
         "failed": 7,
         "errored": 0,
-        "total": 1350,
-        "compliance": 99.48
+        "total": 1390,
+        "compliance": 99.5
       }
     ]
   }
